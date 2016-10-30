@@ -1,10 +1,12 @@
-Welcome to the whitelist_cleaner wiki!
+# Welcome to the whitelist_cleaner wiki!
 
-This program require the statistics from ftbu. They can be find inside your world folder.
-Default settings remove anyone with less than 10h played or last seen was 10 days ago.
+### Requirement:
+* FTBU statistics.
+### Cleaning:
+* Players with less than 10 hours played.
+* Players that has been offline for more than 10 days.
 
-
-How to use:
+### How to use:
 
 1. Copy whitelist.json (from your server directory) and <world>/stats to the same folder as the program.
 1. Execute the clean_wl.py
