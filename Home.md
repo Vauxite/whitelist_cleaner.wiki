@@ -8,7 +8,7 @@
 
 ### How to use:
 
-1. Copy whitelist.json (from your server directory) and <world>/stats to the same folder as the program.
+1. Copy whitelist.json (from your server directory) and MinecraftServer/world/stats to the same folder as the program.
 1. Execute the clean_wl.py
 1. Two files will be created.
 2. deleted_players.json - containing all players that has been removed.
